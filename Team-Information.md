@@ -54,3 +54,5 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ### Trevor Massengill
 
+![Trevor Massengill](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472948995/Trevor_dqg9a5.jpg)
+
