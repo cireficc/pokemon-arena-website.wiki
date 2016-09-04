@@ -6,6 +6,10 @@ To simplify this task, and to have numerical data to work with, we decided to cr
 
 This allowed us to not only see what the team was most familiar with, but also what they wanted to work with the most. In turn, this allowed us to create a coefficient for the ***estimated team productivity*** in each technology. Below are several charts quantifying this information, where the chart values are totals for team.
 
+We also included other questions around topics such as UX, testing, and leadership.
+
+A PDF of the raw survey results can be located [here](https://drive.google.com/file/d/0BxgjVobnjCuRY292akJiY21PU1E/view?usp=sharing).
+
 ---
 
 ![Experience](http://res.cloudinary.com/cis-467-fall-2016/image/upload/v1473001060/Experience_wgocj4.png)
