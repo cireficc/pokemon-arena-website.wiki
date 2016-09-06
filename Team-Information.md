@@ -56,3 +56,30 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ![Trevor Massengill](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472948995/Trevor_dqg9a5.jpg)
 
+### Trevor Massengill
+
+#### About Me:
+
+This is my last semester at GVSU, I have no plans for pursuing further education at this time.
+
+I am not certain what I would like to do after graduation, I find a great many topics interesting and could see myself working in many different fields, as long as the company and team are reliable and friendly. However, I do know that I would not like to work with security systems or database maintenance.
+
+I like gaming, writing, coming up with new ideas for programs as well as how to improve things in my free time.
+
+#### Contact Information
+
+e-mail: massentr@mail.gvsu.edu
+
+#### My strengths include:
+
+ - Java
+ - C++
+ - JavaScript (CSS, HTML)
+ - Python
+ - Artificial Intelligence Concepts
+
+#### My Weaknesses include:
+
+ - Data Comm concepts
+ - C
+ - Git (version control)
