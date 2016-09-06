@@ -76,7 +76,6 @@ My current weakness include:
 
 ![Trevor Massengill](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472948995/Trevor_dqg9a5.jpg)
 
-### Trevor Massengill
 
 #### About Me:
 
