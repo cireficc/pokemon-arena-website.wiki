@@ -10,11 +10,14 @@ Below we have each team member with some basic information about them.
 
 ![Chris Cirefice](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472943996/Chris_j7wpgr.jpg)
 
+
+#### About Me:
+
 I'm a Computer Science and French double-major, with a minor in Applied Linguistics. I'm also studying Japanese and soon, Russian. I'm particularly interested in natural language syntax and morphology, and plan to pursue a PhD in Computational Linguistics after a few years of teaching English in France and Japan.
 
 In my free time, I enjoy playing piano, guitar and singing, writing my own music, as well as cooking and playing tennis. There's also some time spent playing video games such as Smite and Overwatch.
 
-As for my technical experience, I am proficient in:
+####As for my technical experience, I am proficient in:
 
  - Ruby (and Ruby on Rails)
  - SQL (PostgreSQL/MySQL)
@@ -25,7 +28,7 @@ As for my technical experience, I am proficient in:
 
 and am particularly interested in Ruby on Rails and databases (but namely PostgreSQL), specifically for the purpose of building RESTful APIs.
 
-I am lacking significant expertise in:
+####I am lacking significant expertise in:
 
  - user interface design (UX)
  - functional languages
@@ -48,7 +51,7 @@ After short bouts of being both Engineering and Geography majors, I decided to b
 
 My interests are broad and varied, which is another reason why I chose Computer Science - it's a discipline that allows for one to pursue a wide range of interests. I enjoy backpacking, anthropology, guitar, carpentry, and gaming as well as learning new skills in general. If there's something I don't know how to do, make, or build, I want to know how it's done.
 
-My technical strengths include:
+####My technical strengths include:
 
 - The OO Paradigm (Java, C++, CM)
 - System Level Programming (C)
@@ -56,7 +59,7 @@ My technical strengths include:
 - AI Concepts
 - Learning new frameworks/languages
 
-My current weakness include:
+####My current weakness are:
 
 - Web Application Programming
 - Databases
