@@ -66,10 +66,6 @@ I am not certain what I would like to do after graduation, I find a great many t
 
 I like gaming, writing, coming up with new ideas for programs as well as how to improve things in my free time.
 
-#### Contact Information
-
-e-mail: massentr@mail.gvsu.edu
-
 #### My strengths include:
 
  - Java
