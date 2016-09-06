@@ -42,6 +42,8 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ### Nathan Anderle
 
+![Nathan Anderle](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250,w_375/v1473199236/Nathan_Anderle_kcnk0r.jpg)
+
 
 
 ---
