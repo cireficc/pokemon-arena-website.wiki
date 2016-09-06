@@ -44,6 +44,24 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ![Nathan Anderle](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250,w_375/v1473199236/Nathan_Anderle_kcnk0r.jpg)
 
+After short bouts of being both Engineering and Geography majors, I decided to become a Computer Science major at GVSU. This decision was made because, at the end of the day, I love building things and figuring out how stuff works, but not necessarily all of the red tape that comes with being a "traditional" engineer. I don't particularly like the thought of **not** being able to recompile a suspension bridge after finding an error in it!
+
+My interests are broad and varied, which is another reason why I chose Computer Science - it's a discipline that allows for one to pursue a wide range of interests. I enjoy backpacking, anthropology, guitar, carpentry, and gaming as well as learning new skills in general. If there's something I don't know how to do, make, or build, I want to know how it's done.
+
+My technical strengths include:
+
+- The OO Paradigm (Java, C++, CM)
+- System Level Programming (C)
+- Python
+- AI Concepts
+- Learning new frameworks/languages
+
+My current weakness include:
+
+- Web Application Programming
+- Databases
+- Mobile development
+
 
 
 ---
