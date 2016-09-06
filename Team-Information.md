@@ -77,7 +77,7 @@ My interests are broad and varied, which is another reason why I chose Computer 
 
 ### Trevor Massengill
 
-![Trevor Massengill](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472948995/Trevor_dqg9a5.jpg)
+![Trevor Massengill](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250,w_187/v1472948995/Trevor_dqg9a5.jpg)
 
 
 #### About Me:
