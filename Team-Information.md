@@ -69,6 +69,23 @@ My interests are broad and varied, which is another reason why I chose Computer 
 
 ### Spencer Amann
 
+About Me:
+This is my last year at GVSU. I have been the President of the Computing Club for the past year, where I am to bring more knowledge and connections to the students of GV. After I graduate, I would like to be a software engineer in a place that sees no snow. I also have plans to step foot on every continent.
+
+I like cycling, wood carving, skateboarding, hiking, writing, and playing cards.
+
+My strengths include:
+- Java
+- Swift
+- Python
+- C
+- UX Design/Development
+- Mobile development
+- Git
+
+My weaknesses include:
+- Database management
+- Web development
 
 
 ---
