@@ -2,7 +2,7 @@
 
 Below we have each team member with some basic information about them.
 
-**Note**: Our primary line of communication is our private Slack team. We use this for short discussions, quick reminders, etc. that one might send through a text message. Longer discussions is always handled via weekly group meetings, and any updates to those discussions are always posted on the relevant Github Issue. Thus, **we have no reason to expose our neither our phone numbers nor email addresses to the entirety of the internet**.
+**Note**: Our primary line of communication is our private Slack team. We use this for short discussions, quick reminders, etc. that one might send through a text message. Longer discussions are always handled via weekly group meetings, and any updates to those discussions are always posted on the relevant Github Issue. Thus, **we have no reason to expose our neither our phone numbers nor email addresses to the entirety of the internet**.
 
 ---
 
@@ -10,14 +10,13 @@ Below we have each team member with some basic information about them.
 
 ![Chris Cirefice](https://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,w_250/v1472943996/Chris_j7wpgr.jpg)
 
-
-#### About Me:
+**About Me:**
 
 I'm a Computer Science and French double-major, with a minor in Applied Linguistics. I'm also studying Japanese and soon, Russian. I'm particularly interested in natural language syntax and morphology, and plan to pursue a PhD in Computational Linguistics after a few years of teaching English in France and Japan.
 
 In my free time, I enjoy playing piano, guitar and singing, writing my own music, as well as cooking and playing tennis. There's also some time spent playing video games such as Smite and Overwatch.
 
-#### As for my technical experience, I am proficient in:
+**MY strengths include:**
 
  - Ruby (and Ruby on Rails)
  - SQL (PostgreSQL/MySQL)
@@ -28,7 +27,7 @@ In my free time, I enjoy playing piano, guitar and singing, writing my own music
 
 and am particularly interested in Ruby on Rails and databases (but namely PostgreSQL), specifically for the purpose of building RESTful APIs.
 
-#### I am lacking significant expertise in:
+**MY weaknesses include:**
 
  - user interface design (UX)
  - functional languages
@@ -51,7 +50,7 @@ After short bouts of being both Engineering and Geography majors, I decided to b
 
 My interests are broad and varied, which is another reason why I chose Computer Science - it's a discipline that allows for one to pursue a wide range of interests. I enjoy backpacking, anthropology, guitar, carpentry, and gaming as well as learning new skills in general. If there's something I don't know how to do, make, or build, I want to know how it's done.
 
-#### My technical strengths include:
+**My technical strengths include:**
 
 - The OO Paradigm (Java, C++, CM)
 - System Level Programming (C)
@@ -59,7 +58,7 @@ My interests are broad and varied, which is another reason why I chose Computer 
 - AI Concepts
 - Learning new frameworks/languages
 
-#### My current weakness are:
+**My current weakness are:**
 
 - Web Application Programming
 - Databases
@@ -69,9 +68,11 @@ My interests are broad and varied, which is another reason why I chose Computer 
 
 ### Spencer Amann
 
+![Spencer Amann](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250/v1473210362/spencer_o1okgt.jpg)
+
 **About Me:**
 
-This is my last year at GVSU. I have been the President of the Computing Club for the past year, where I am to bring more knowledge and connections to the students of GV. After I graduate, I would like to be a software engineer in a place that sees no snow. I also have plans to step foot on every continent.
+This is my last year at GVSU. I have been the President of the Computing Club for the past year, where I aim to bring more knowledge and connections to the students of GV. After I graduate, I would like to be a software engineer in a place that sees no snow. I also have plans to step foot on every continent.
 
 I like cycling, wood carving, skateboarding, hiking, writing, and playing cards.
 
@@ -88,15 +89,13 @@ I like cycling, wood carving, skateboarding, hiking, writing, and playing cards.
 - Database management
 - Web development
 
-
 ---
 
 ### Trevor Massengill
 
 ![Trevor Massengill](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250,w_187/v1472948995/Trevor_dqg9a5.jpg)
 
-
-#### About Me:
+**About Me:**
 
 This is my last semester at GVSU, I have no plans for pursuing further education at this time.
 
@@ -104,7 +103,7 @@ I am not certain what I would like to do after graduation, I find a great many t
 
 I like gaming, writing, coming up with new ideas for programs as well as how to improve things in my free time.
 
-#### My strengths include:
+**My strengths include:**
 
  - Java
  - C++
@@ -112,7 +111,7 @@ I like gaming, writing, coming up with new ideas for programs as well as how to 
  - Python
  - Artificial Intelligence Concepts
 
-#### My Weaknesses include:
+**My Weaknesses include:**
 
  - Data Comm concepts
  - C
