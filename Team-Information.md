@@ -16,7 +16,7 @@ I'm a Computer Science and French double-major, with a minor in Applied Linguist
 
 In my free time, I enjoy playing piano, guitar and singing, writing my own music, as well as cooking and playing tennis. There's also some time spent playing video games such as Smite and Overwatch.
 
-**MY strengths include:**
+**My strengths include:**
 
  - Ruby (and Ruby on Rails)
  - SQL (PostgreSQL/MySQL)
@@ -27,7 +27,7 @@ In my free time, I enjoy playing piano, guitar and singing, writing my own music
 
 and am particularly interested in Ruby on Rails and databases (but namely PostgreSQL), specifically for the purpose of building RESTful APIs.
 
-**MY weaknesses include:**
+**My weaknesses include:**
 
  - user interface design (UX)
  - functional languages
@@ -40,18 +40,19 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ![Mitchell Couturier](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250/v1473257350/Mitch_Color_obwits.jpg)
 
-**About Me**
+**About Me:**
+
 I am a Computer Science Major, and am in my fourth year at GVSU. I am very eager to learning new skills, so this major was a perfect fit for me considering there seems to be an endless amount of things to learn. Once I graduate in Fall 2017, I would like to move out of Michigan and find a job where I can work with either front-end design or game development. 
 
 In addition to my interest in software development, I am also very interested in both film and music, particularly singing. I am currently the President of an A Cappella group at GVSU called "GV GrooVe!", and am very involved with it during the academic year. 
 
-**My technical strengths include:**
+**My strengths include:**
 
 - Object-Oriented Progamming (Mainly Java / C#)
 - SQL and Database Management
 - User Interface Design
 
-**My current weakness are:**
+**My weaknesses include:**
 
 - Mobile Development
 - Web Development
@@ -62,11 +63,13 @@ In addition to my interest in software development, I am also very interested in
 
 ![Nathan Anderle](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250,w_375/v1473199236/Nathan_Anderle_kcnk0r.jpg)
 
+**About me:**
+
 After short bouts of being both Engineering and Geography majors, I decided to become a Computer Science major at GVSU. This decision was made because, at the end of the day, I love building things and figuring out how stuff works, but not necessarily all of the red tape that comes with being a "traditional" engineer. I don't particularly like the thought of **not** being able to recompile a suspension bridge after finding an error in it!
 
 My interests are broad and varied, which is another reason why I chose Computer Science - it's a discipline that allows for one to pursue a wide range of interests. I enjoy backpacking, anthropology, guitar, carpentry, and gaming as well as learning new skills in general. If there's something I don't know how to do, make, or build, I want to know how it's done.
 
-**My technical strengths include:**
+**My strengths include:**
 
 - The OO Paradigm (Java, C++, CM)
 - System Level Programming (C)
@@ -74,7 +77,7 @@ My interests are broad and varied, which is another reason why I chose Computer 
 - AI Concepts
 - Learning new frameworks/languages
 
-**My current weakness are:**
+**My weaknesses include:**
 
 - Web Application Programming
 - Databases
@@ -127,7 +130,7 @@ I like gaming, writing, coming up with new ideas for programs as well as how to 
  - Python
  - Artificial Intelligence Concepts
 
-**My Weaknesses include:**
+**My weaknesses include:**
 
  - Data Comm concepts
  - C
