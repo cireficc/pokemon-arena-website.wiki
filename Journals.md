@@ -2,74 +2,74 @@
 
 This page contains the entire team's journals for each sprint, as simple links to documents stored in our team's Google Drive folder. This seems to be the easiest method for organization and transparency of our team's work on the project. Journals are reports exported as PDF from [Toggl](https://www.toggl.com).
 
-There is a journal for the team as a whole (everyone's time), as well as a journal per-individual; each journal contains an overview, as well as a detailed breakdown.
+There is a journal for the team as a whole (everyone's time), as well as a journal per-individual; each journal contains a summary, as well as a detailed breakdown.
 
 ### Sprint 0 (pre-development, aka the planning stages)
 
-**Team's Journal:** Overview; Detailed
+**Team's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRVEpDejVSNm90LXc); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRQV81bHZTWS10VjA)
 
-**Chris Cirefice's Journal:** Overview; Detailed
+**Chris Cirefice's Journal:** [Summary](); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRT25ZY2FKMl92VFE)
 
-**Mitchell Couturier's Journal:** Overview; Detailed
+**Mitchell Couturier's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuReDhHREQyc2ZEYUE); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRa19BS2g3NElUR00)
 
-**Nathan Anderle's Journal:** Overview; Detailed
+**Nathan Anderle's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRemxXbGxaVWl5TE0); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRT3o5QjJSMUpYY1k)
 
-**Spencer Amann's Journal:** Overview; Detailed
+**Spencer Amann's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRSXAyZzJrY3ZiaUU); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRZmt4Z0xVcmo3Nlk)
 
-**Trevor Massengill's Journal** Overview; Detailed
+**Trevor Massengill's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRRTJQbXprVGlNNHc); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuReDRscE9ZV0lKcUk)
 
 ### Sprint 1
 
-**Team's Journal:** Overview; Detailed
+**Team's Journal:** Summary; Detailed
 
-**Chris Cirefice's Journal:** Overview; Detailed
+**Chris Cirefice's Journal:** Summary; Detailed
 
-**Mitchell Couturier's Journal:** Overview; Detailed
+**Mitchell Couturier's Journal:** Summary; Detailed
 
-**Nathan Anderle's Journal:** Overview; Detailed
+**Nathan Anderle's Journal:** Summary; Detailed
 
-**Spencer Amann's Journal:** Overview; Detailed
+**Spencer Amann's Journal:** Summary; Detailed
 
-**Trevor Massengill's Journal** Overview; Detailed
+**Trevor Massengill's Journal:** Summary; Detailed
 
 ### Sprint 2
 
-**Team's Journal:** Overview; Detailed
+**Team's Journal:** Summary; Detailed
 
-**Chris Cirefice's Journal:** Overview; Detailed
+**Chris Cirefice's Journal:** Summary; Detailed
 
-**Mitchell Couturier's Journal:** Overview; Detailed
+**Mitchell Couturier's Journal:** Summary; Detailed
 
-**Nathan Anderle's Journal:** Overview; Detailed
+**Nathan Anderle's Journal:** Summary; Detailed
 
-**Spencer Amann's Journal:** Overview; Detailed
+**Spencer Amann's Journal:** Summary; Detailed
 
-**Trevor Massengill's Journal** Overview; Detailed
+**Trevor Massengill's Journal:** Summary; Detailed
 
 ### Sprint 3
 
-**Team's Journal:** Overview; Detailed
+**Team's Journal:** Summary; Detailed
 
-**Chris Cirefice's Journal:** Overview; Detailed
+**Chris Cirefice's Journal:** Summary; Detailed
 
-**Mitchell Couturier's Journal:** Overview; Detailed
+**Mitchell Couturier's Journal:** Summary; Detailed
 
-**Nathan Anderle's Journal:** Overview; Detailed
+**Nathan Anderle's Journal:** Summary; Detailed
 
-**Spencer Amann's Journal:** Overview; Detailed
+**Spencer Amann's Journal:** Summary; Detailed
 
-**Trevor Massengill's Journal** Overview; Detailed
+**Trevor Massengill's Journal:** Summary; Detailed
 
 ### Sprint 4
 
-**Team's Journal:** Overview; Detailed
+**Team's Journal:** Summary; Detailed
 
-**Chris Cirefice's Journal:** Overview; Detailed
+**Chris Cirefice's Journal:** Summary; Detailed
 
-**Mitchell Couturier's Journal:** Overview; Detailed
+**Mitchell Couturier's Journal:** Summary; Detailed
 
-**Nathan Anderle's Journal:** Overview; Detailed
+**Nathan Anderle's Journal:** Summary; Detailed
 
-**Spencer Amann's Journal:** Overview; Detailed
+**Spencer Amann's Journal:** Summary; Detailed
 
-**Trevor Massengill's Journal** Overview; Detailed
+**Trevor Massengill's Journal:** Summary; Detailed
