@@ -4,6 +4,7 @@
 
 - [[Home]]
 - [[Team Information]]
+- [[Journals]]
 - [[Team Schedule]]
 
 ### Team Links
