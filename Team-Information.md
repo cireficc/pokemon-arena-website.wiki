@@ -38,7 +38,23 @@ and am not especially interested in UX, as much as I tell myself "but I want to 
 
 ### Mitchell Couturier
 
+![Mitchell Couturier](http://res.cloudinary.com/cis-467-fall-2016/image/upload/c_scale,h_250/v1473257350/Mitch_Color_obwits.jpg)
 
+**About Me**
+I am a Computer Science Major, and am in my fourth year at GVSU. I am very eager to learning new skills, so this major was a perfect fit for me considering there seems to be an endless amount of things to learn. Once I graduate in Fall 2017, I would like to move out of Michigan and find a job where I can work with either front-end design or game development. 
+
+In addition to my interest in software development, I am also very interested in both film and music, particularly singing. I am currently the President of an A Cappella group at GVSU called "GV GrooVe!", and am very involved with it during the academic year. 
+
+**My technical strengths include:**
+
+- Object-Oriented Progamming (Mainly Java / C#)
+- SQL and Database Management
+- User Interface Design
+
+**My current weakness are:**
+
+- Mobile Development
+- Web Development
 
 ---
 
