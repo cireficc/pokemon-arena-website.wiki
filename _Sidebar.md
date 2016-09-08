@@ -6,6 +6,7 @@
 - [[Team Information]]
 - [[Journals]]
 - [[Team Schedule]]
+- [[Prospectus]]
 
 ### Team Links
 
