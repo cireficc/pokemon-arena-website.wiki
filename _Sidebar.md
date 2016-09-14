@@ -11,8 +11,14 @@
 ### Team Links
 
 - [Slack](https://cis467-fall2016.slack.com/messages/general/)
-- [Pokemon Arena! Website Repo](https://github.com/cireficc/pokemon-arena-website)
-- [Pokemon Arena! Website Waffle Board](https://waffle.io/cireficc/pokemon-arena-website)
+- [*Pokémon Arena!* Website Repo](https://github.com/cireficc/pokemon-arena-website)
+- [*Pokémon Arena!* Website Waffle Board](https://waffle.io/cireficc/pokemon-arena-website)
+- [*Pokémon Arena!* Battle Engine Repo](https://github.com/cireficc/pokemon-arena-battle-engine)
+- [*Pokémon Arena!* Battle Engine Waffle Board](https://waffle.io/cireficc/pokemon-arena-battle-engine)
+- [*Pokémon Arena!* Android Repo](https://github.com/cireficc/pokemon-arena-android)
+- [*Pokémon Arena!* Android Waffle Board](https://waffle.io/cireficc/pokemon-arena-android)
+- [*Pokémon Arena!* Rails REST API Repo](https://github.com/cireficc/pokemon-arena-web-api-rails)
+- [*Pokémon Arena!* Rails REST API Waffle Board](https://waffle.io/cireficc/pokemon-arena-web-api-rails)
 - [Google Drive Project Folder](https://drive.google.com/drive/folders/0BxgjVobnjCuRUjdqR1ktWmNCS28)
 - [Toggl](https://toggl.com/app/timer)
 
