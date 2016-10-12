@@ -8,7 +8,7 @@
 - [[Team Schedule]]
 - [[Prospectus]]
 - [Feasibility Study](https://docs.google.com/a/mail.gvsu.edu/document/d/1qut-cvB9ohZx5JHvaM4-4zpcM3uxPmkM9mL4vdt3fGA/edit?usp=sharing)
-- [Project Burndowns](https://docs.google.com/spreadsheets/d/17yLQdGIVteyEZiCnXzjFT4KHsxC7y6-L1xhQycN1AUY/edit?usp=sharing)
+- [[Project Burndowns]]
 - [[Sprint Reports]]
 
 ### Team Links
