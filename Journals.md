@@ -20,17 +20,17 @@ There is a journal for the team as a whole (everyone's time), as well as a journ
 
 ### Sprint 1
 
-**Team's Journal:** Summary; Detailed
+**Team's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRd0Q1WTZLdDVHZkU); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRZ1ZqS0NaMVlXc3c)
 
-**Chris Cirefice's Journal:** Summary; Detailed
+**Chris Cirefice's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRNjEtSzMwYTN0TmM); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRN3pQZ0pJUzRxMTQ)
 
-**Mitchell Couturier's Journal:** Summary; Detailed
+**Mitchell Couturier's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRRWxvYmNWeWQ3d2s); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRM2JRdmRMX3g3d0k)
 
-**Nathan Anderle's Journal:** Summary; Detailed
+**Nathan Anderle's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRbTRUdEFzY0c1bUk); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRdXJka3NWNkhzTmM)
 
-**Spencer Amann's Journal:** Summary; Detailed
+**Spencer Amann's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRd0pvSjRDVFpNOWc); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRX1RJSWV0elJlYTQ)
 
-**Trevor Massengill's Journal:** Summary; Detailed
+**Trevor Massengill's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRd0Q1WTZLdDVHZkU); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRZ1ZqS0NaMVlXc3c)
 
 ### Sprint 2
 
