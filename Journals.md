@@ -58,7 +58,7 @@ There is a journal for the team as a whole (everyone's time), as well as a journ
 
 **Spencer Amann's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaTWJPVjBEbzhMeDA); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaRGhHNHFsNXFTdWc)
 
-**Trevor Massengill's Journal:** [Summary](); [Detailed]()
+**Trevor Massengill's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaTWptUl9xQ1FTM3c); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaVzFxRDRQVFVSWjg)
 
 ### Sprint 4
 
