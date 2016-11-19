@@ -48,17 +48,17 @@ There is a journal for the team as a whole (everyone's time), as well as a journ
 
 ### Sprint 3
 
-**Team's Journal:** Summary; Detailed
+**Team's Journal:** [Summary](https://drive.google.com/a/mail.gvsu.edu/file/d/0B6RsJb4zfVHacjBBYVhsc0pFU0k/view); [Detailed]()
 
-**Chris Cirefice's Journal:** Summary; Detailed
+**Chris Cirefice's Journal:** [Summary](); [Detailed]()
 
-**Mitchell Couturier's Journal:** Summary; Detailed
+**Mitchell Couturier's Journal:** [Summary](); [Detailed]()
 
-**Nathan Anderle's Journal:** Summary; Detailed
+**Nathan Anderle's Journal:** [Summary](); [Detailed]()
 
-**Spencer Amann's Journal:** Summary; Detailed
+**Spencer Amann's Journal:** [Summary](); [Detailed]()
 
-**Trevor Massengill's Journal:** Summary; Detailed
+**Trevor Massengill's Journal:** [Summary](); [Detailed]()
 
 ### Sprint 4
 
