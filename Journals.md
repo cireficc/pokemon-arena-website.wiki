@@ -48,15 +48,15 @@ There is a journal for the team as a whole (everyone's time), as well as a journ
 
 ### Sprint 3
 
-**Team's Journal:** [Summary](https://drive.google.com/a/mail.gvsu.edu/file/d/0B6RsJb4zfVHacjBBYVhsc0pFU0k/view); [Detailed]()
+**Team's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHacjBBYVhsc0pFU0k); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaQjFPV2NTVENTdnc)
 
-**Chris Cirefice's Journal:** [Summary](); [Detailed]()
+**Chris Cirefice's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaNHNSMFhlSHlIdG8); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaejZTSGZnUDNOenM)
 
-**Mitchell Couturier's Journal:** [Summary](); [Detailed]()
+**Mitchell Couturier's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaZ21XenNvcUwwS2M); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaMVRHMXJQcmhBWms)
 
-**Nathan Anderle's Journal:** [Summary](); [Detailed]()
+**Nathan Anderle's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaRFlvWV9HdWxzS2c); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaM2Z1Y0xGSFZZVWc)
 
-**Spencer Amann's Journal:** [Summary](); [Detailed]()
+**Spencer Amann's Journal:** [Summary](https://drive.google.com/open?id=0B6RsJb4zfVHaTWJPVjBEbzhMeDA); [Detailed](https://drive.google.com/open?id=0B6RsJb4zfVHaRGhHNHFsNXFTdWc)
 
 **Trevor Massengill's Journal:** [Summary](); [Detailed]()
 
