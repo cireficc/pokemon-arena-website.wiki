@@ -3,6 +3,7 @@
 ### Main Pages
 
 - [[Home]]
+- [[Final Presentation and Report]]
 - [[Team Information]]
 - [[Journals]]
 - [[Team Schedule]]
