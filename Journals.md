@@ -73,3 +73,7 @@ There is a journal for the team as a whole (everyone's time), as well as a journ
 **Spencer Amann's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRMEJWNGRrcmxRSEk); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRcWhPNXF3Z281bE0)
 
 **Trevor Massengill's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRUEFDaFZCb2lpWXM); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRMmxmZElkcEpUX28)
+
+### Full Project Journal
+
+**Team's Journal:** [Summary](https://drive.google.com/open?id=0BxgjVobnjCuRQWd6YUN1dWtpeE0); [Detailed](https://drive.google.com/open?id=0BxgjVobnjCuRXzJmNXhKUFJMRHc)
